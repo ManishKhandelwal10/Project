@@ -11,7 +11,8 @@
    
      <% for(let listing of allListings) { %>
 
-    <div class="card col listing-card" style="width: 18rem;">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
+    <div class="card listing-card">
        
       <a href="/listings/<%= listing._id %>" class="listing-link"> 
    <img
@@ -25,14 +26,15 @@
   <div class="card-body">
       <p class="card-text">
           <b><%=listing.title%></b> <br />
-          &#8377; <%=listing.price.toLocaleString("en-IN")%> /-
-          <i class="tax-info">&nbsp;&nbsp;+12% GST</i>
+          &#8377; <%=listing.price.toLocaleString("en-IN")%> / night
+          <i class="tax-info">&nbsp;&nbsp;+18% GST</i>
         </p>
     <a href="#" class="btn btn-primary">Go somewhere</a>
   </div>
 </div>
 <% } %>
  </a>
+</div>
 </div>
     <ul>
       <% for(let listing of allListings) { %>
