@@ -62,7 +62,7 @@ const validateListing = (req,res, next) => {
 
   // Home Route
 app.get("/", (req,res) => {
-    res.send("hi, i am root");
+    res.redirect("/listings");
 });
 
 const store = MongoStore.create ({
