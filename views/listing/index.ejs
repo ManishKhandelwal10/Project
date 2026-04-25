@@ -7,14 +7,16 @@
     <form method="GET" action="/listings/new">
       <button> Create New Listing </button>
     </form>
-      <div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1 mt-3">
-   
-     <% for(let listing of allListings) { %>
 
-    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
-    <div class="card listing-card">
-       
-      <a href="/listings/<%= listing._id %>" class="listing-link"> 
+    <div class="container">
+  <div class="row mt-3">
+
+    <% for(let listing of alllistings) { %>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="card listing-card">
+
+         <a href="/listings/<%= listing._id %>" class="listing-link"> 
    <img
         src="<%= listing.image.url %>"
         class="card-img-top"
@@ -22,20 +24,25 @@
         style="height: 20rem"
       />
       <div class="card-img-overlay"> Manish </div>
-      
-  <div class="card-body">
-      <p class="card-text">
-          <b><%=listing.title%></b> <br />
-          &#8377; <%=listing.price.toLocaleString("en-IN")%> / night
-          <i class="tax-info">&nbsp;&nbsp;+18% GST</i>
-        </p>
-    <a href="#" class="btn btn-primary">Go somewhere</a>
+
+        <div class="card-body">
+          <p class="card-text">
+            <b><%= listing.title %></b><br>
+            ₹ <%= listing.price.toLocaleString("en-IN") %> / night
+          </p>
+
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+
+      </div>
+    </div>
+
+    <% } %>
+
   </div>
 </div>
-<% } %>
- </a>
-</div>
-</div>
+      
+
     <ul>
       <% for(let listing of allListings) { %>
       <li><a href="/listings/<%= listing._id %>"> <%= listing.title %> </a></li>
