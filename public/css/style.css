@@ -3,11 +3,12 @@ body{
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    background-color: #C2C2C2;
 }
 
 .navbar {
     height: 5rem;
-    background-color: white;
+    background-color: burlywood;
 }
 
 body{
@@ -24,11 +25,12 @@ body{
 
 .container{
     flex: 1;
+    color: #003333;
 }
 
 .navbar{
     height: 5rem;
-    background-color: white;
+    background-color: darkorchid;
 }
 
 .fa-compass{
@@ -37,7 +39,7 @@ body{
 }
 
 .nav-link{
-    color: #222222 !important;
+    color: lavenderblush  !important;
 }
 
 /* footer */
@@ -74,15 +76,20 @@ body{
     border: none !important;
     margin-bottom: 2rem;
 }
+.listing-card img {
+    border-radius: 1rem;
+}
 
 .card-img-top{
     border-radius: 1rem !important;
     width: 100%;
     object-fit: cover;
+
 }
 
 .card-body {
     padding: 0 !important;
+    color: black;
 }
 
 .card-text p{
@@ -121,6 +128,7 @@ body{
 
 .btns{
     display: flex;
+    color: cadetblue;
 }
 
 .show-card{
